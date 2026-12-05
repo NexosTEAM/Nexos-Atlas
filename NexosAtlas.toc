@@ -1,0 +1,14 @@
+## Interface: 16001
+## Title: Nexos Atlas
+## Notes: Illustrated landmarks and transport for the world and flight maps.
+## Author: NexosTEAM
+## Version: 1.0.0
+## SavedVariables: NexosAtlasDB
+Locations.lua
+Instances.lua
+TerrainData.lua
+Reveal.lua
+InstanceGuideData.lua
+DungeonDrops.lua
+InstanceGuide.lua
+Atlas.lua
